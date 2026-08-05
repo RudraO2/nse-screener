@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nse-screener"
+version = "0.1.0"
+description = "NSE/BSE stock screener with Howard Marks cycle scoring and Minervini Trend Template"
+requires-python = ">=3.11"
+dependencies = [
+    "yfinance>=0.2.58",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "python-dateutil>=2.9.0",
+    "requests>=2.32.0",
+]
+
+[project.scripts]
+nse-screener = "nse_screener.__main__:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.coverage.run]
+source = ["src/nse_screener"]
+omit = ["*/refresh_mapping.py", "*/validate_mapping.py"]

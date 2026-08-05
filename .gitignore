@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# virtual envs
+.venv/
+venv/
+env/
+
+# runtime data cache (regenerated from yfinance)
+data/
+
+# os / editor
+.DS_Store
+.vscode/
