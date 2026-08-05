@@ -1,5 +1,7 @@
 # NSE Screener
 
+[![CI](https://github.com/RudraO2/nse-screener/actions/workflows/ci.yml/badge.svg)](https://github.com/RudraO2/nse-screener/actions/workflows/ci.yml)
+
 A stock screener for the Indian market that reads the market's mood first, then ranks stocks inside it.
 
 Most screeners just filter on numbers. This one starts a level up. It works out where the broader market and each sector sit in their cycle (the Howard Marks idea that where you are in the cycle matters more than any single stock), then applies momentum-trader criteria (Mark Minervini's trend template) to find the leaders inside the sectors where money is actually flowing.
