@@ -1,7 +1,6 @@
 yfinance>=0.2.58
 pandas>=2.2.0
 numpy>=1.26.0
-pandas-ta>=0.3.14b0
 python-dateutil>=2.9.0
 requests>=2.32.0
 streamlit>=1.32.0
