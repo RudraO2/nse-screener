@@ -2,7 +2,7 @@
 
 > A stock screener for the Indian market that reads the market's mood first, then ranks the strongest stocks inside the sectors money is flowing into.
 
-<!-- LIVE DEMO: after deploying to Streamlit Community Cloud, paste the URL here, e.g. **[▶ Try it live](https://your-app.streamlit.app)** -->
+**[▶ Try it live](https://nse-screener1.streamlit.app)**
 <!-- DEMO: drop a screenshot or GIF of the dashboard here later (the cycle heatmap and a ranked sector table make the best shot). -->
 
 [![CI](https://github.com/RudraO2/nse-screener/actions/workflows/ci.yml/badge.svg)](https://github.com/RudraO2/nse-screener/actions/workflows/ci.yml)
