@@ -15,3 +15,7 @@ data/
 # os / editor
 .DS_Store
 .vscode/
+
+# committed demo snapshot (Nifty-500, powers the live deploy)
+!data/raw/
+!data/raw/price_history.csv
